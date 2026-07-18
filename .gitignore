@@ -1,0 +1,13 @@
+db.sqlite3
+venv/
+env/
+__pycache__/
+*.pyc
+media/
+.env
+cosa.txt
+
+# editor / SO
+.vscode/
+*.swp
+.DS_Store
